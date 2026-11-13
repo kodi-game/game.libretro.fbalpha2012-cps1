@@ -59,7 +59,7 @@ msgstr "Frameskip Tröskelvärde (%)"
 
 msgctxt "#30009"
 msgid "Diagnostic Input"
-msgstr "Diagnostikinmatning"
+msgstr "Diagnostisk inmatning"
 
 msgctxt "#30010"
 msgid "Enables overclocking of the emulated CPU. Can reduce slowdown, but may cause glitches."
@@ -95,7 +95,7 @@ msgstr "Automatiskt"
 
 msgctxt "#30018"
 msgid "Manual"
-msgstr "Manuellt"
+msgstr "Manuell"
 
 msgctxt "#30019"
 msgid "When 'Frameskip' is set to 'Manual', specifies the audio buffer occupancy threshold (percentage) below which frames will be skipped. Higher values reduce the risk of crackling by causing frames to be dropped more frequently."
